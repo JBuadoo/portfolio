@@ -372,7 +372,40 @@
   transform:rotate(7deg)
 }
 .lightbox__close {
-  align-self:center
+  align-self:center;
+  flex:none
+}
+@media (max-width: 760px) {
+  .lightbox {
+    padding: 12px;
+  }
+  .lightbox__frame {
+    max-width: 96vw;
+    max-height: 94dvh;
+    gap: 10px;
+  }
+  .lightbox__paper {
+    padding: 18px 14px 12px;
+    gap: 8px;
+    min-height: 0;
+    overflow: hidden;
+  }
+  .lightbox__viewport {
+    max-height: calc(100dvh - 230px);
+  }
+  .lightbox__paper img,
+  .lightbox video.lightbox__img {
+    max-height: calc(100dvh - 230px);
+  }
+  .lightbox__paper figcaption {
+    font-size: 13px;
+    line-height: 1.3;
+  }
+  .lightbox__tape {
+    width: 68px;
+    height: 20px;
+    top: -8px;
+  }
 }
 .app[data-mode="night"] .lightbox {
   --lb-paper: #24212b;
@@ -853,12 +886,46 @@
   white-space: nowrap;
 }
 @media (max-width: 760px) {
+  .wview {
+    padding: 16px 10px 24px;
+    gap: 12px;
+  }
+  .cam {
+    width: 96vw;
+    padding: 10px 10px 14px;
+    border-radius: 14px;
+  }
+  .cam__top {
+    padding: 0 4px 8px;
+  }
+  .cam__brand {
+    font-size: 12px;
+    letter-spacing: 2px;
+  }
+  .cam__screen {
+    min-height: 46dvh;
+    max-height: calc(100dvh - 190px);
+    padding: 32px 12px 32px;
+  }
+  .cam__grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 8px;
+  }
+  .wframe__wood {
+    padding: 8px;
+  }
+  .wframe__mat {
+    padding: 8px;
+  }
+  .wframe__mat img {
+    max-width: calc(100vw - 64px);
+    max-height: calc(100dvh - 210px);
+  }
   .wzoom { gap: 0; }
   .wzoom__nav { position: absolute; top: 50%; transform: translateY(-50%); z-index: 2; padding: 6px 8px; }
   .wzoom__nav:first-child { left: 2px; }
   .wzoom__nav:last-of-type { right: 2px; }
-  .wzoom .wframe img { max-width: calc(100vw - 92px); max-height: calc(100vh - 260px); }
-  .cam__grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px; }
+  .wzoom .wframe img { max-width: calc(100vw - 84px); max-height: calc(100dvh - 220px); }
 }
 
 /* camera screen: the viewfinder (HUD, corner brackets, PLAYBACK/SHOTS) stays fixed;

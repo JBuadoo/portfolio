@@ -510,6 +510,264 @@ const dev: Book = {
       ],
     },
     {
+      id: "ghana-language",
+      title: "Biribiara Bɔkɔɔ",
+      subtitle: "Ghanaian Language Learning",
+      icon: "globe",
+      logo: "assets/icons/ghana.svg",
+      tagline: "Personal Project · Oct 2026",
+      blurb: "Biribiara Bɔkɔɔ: a personal study app for learning Twi and Fante with voice recordings, notes, and memorization.",
+      spreads: [
+        {
+          left: [
+            { t: "kicker", text: "Personal Project · Oct 2026" },
+            { t: "title", text: "Biribiara Bɔkɔɔ", sub: "Ghanaian Language Learning", logo: "assets/icons/ghana.svg" },
+            {
+              t: "p",
+              lead: true,
+              text: "Culture is very important to me and I often try to keep it alive. One thing I started doing again to keep it alive is to speak and better my Twi and Fante, which are languages in Ghana. That's why I made a personal study app for myself called \"Biribiara Bɔkɔɔ\" (Bee-beeyah-boh-koh), meaning \"Everything Cool\" which is my little catchphrase.",
+            },
+            {
+              t: "p",
+              text: "I used the Ghanaian flag colors, golden accents relating to the abundance of Gold in Ghana (formerly called the Gold Coast), and Adinkra symbols, which are Akan symbols with deep-rooted meaning. These blended together into a Quizlet-like studying platform where I can input words, phrases, and sentences to study with my own voice recordings, notes, and a studying algorithm to better memorization.",
+            },
+          ],
+          right: [
+            {
+              t: "gallery",
+              cols: 1,
+              bare: true,
+              fit: "contain",
+              images: [
+                img("bb-1", "Biribiara Bɔkɔɔ - Flashcards study mode with audio pronunciation"),
+                img("bb-2", "Biribiara Bɔkɔɔ - Vocabulary library and phrase mastery list"),
+                img("bb-3", "Biribiara Bɔkɔɔ - Side-by-side bilingual parallel text reader"),
+              ],
+            },
+          ],
+        },
+        {
+          left: [
+            { t: "spacer" },
+            {
+              t: "gallery",
+              phone: true,
+              large: true,
+              cols: 2,
+              images: [
+                img("bb-4", "Biribiara Bɔkɔɔ - Mobile flashcards interface"),
+                img("bb-vocab", "Biribiara Bɔkɔɔ - Create New Vocabulary entry modal"),
+              ],
+            },
+            { t: "spacer" },
+          ],
+          right: [
+            { t: "kicker", text: "Features & Stack" },
+            {
+              t: "list",
+              title: "Core features",
+              items: [
+                "Flashcards with flip interactions, shuffle mode and native audio clips",
+                "Vocabulary categorization by word, phrase, and sentence",
+                "Mastery tracking: Unrated, Difficult, Good, and Mastered",
+                "Custom Akan character bar (ɛ, ɔ, ŋ, Ɲ) for authentic input",
+                "Dual-column parallel text reader for bilingual study",
+              ],
+            },
+            { t: "tags", title: "Built with", items: ["Figma", "React", "TypeScript", "Tailwind CSS", "Web Audio API"] },
+          ],
+        },
+      ],
+    },
+    {
+      id: "rust-os-rebuild",
+      title: "Rust OS Rebuild",
+      subtitle: "System Clients in Rust",
+      icon: "server",
+      logo: "assets/icons/dwennimmen.svg",
+      tagline: "Personal Project · 2026",
+      blurb: "Rebuilding core Windows utilities in Rust—File Explorer, Task Manager, and Taskbar—with Adinkra icons and Kente-inspired frosted UI.",
+      spreads: [
+        {
+          left: [
+            { t: "kicker", text: "Personal Project · 2026" },
+            { t: "title", text: "Rust OS Rebuild", sub: "Custom system clients in Rust", logo: "assets/icons/dwennimmen.svg" },
+            {
+              t: "p",
+              lead: true,
+              text: "I love researching new innovations in tech, and I recently heard about Rust, a programming language used to make fast, reliable, memory-efficient software. This is especially important now since RAM prices have skyrocketed. With a bit of help from Claude and Gemini—since Rust is very new to me—I was able to build a new OS experience for my computer using Rust. I started smaller with my File Explorer, then Task Manager, then totally recreated my taskbar. This has cut my RAM usage significantly, and I'm hoping to move on to making a browser client next as my Magnum Opus.",
+            },
+            {
+              t: "list",
+              title: "OS clients",
+              items: [
+                "Nkannea — File Explorer",
+                "Denkyem — Task Manager / System Monitor",
+                "Custom Taskbar rebuild",
+                "Browser client (planned next)",
+              ],
+            },
+          ],
+          right: [
+            {
+              t: "image",
+              img: img(
+                "nkannea",
+                "Nkannea - Rust-based File Explorer with frosted dark UI and Kente-inspired patterns",
+                "Nkannea (File Explorer) — stands for technological advancements."
+              ),
+              fit: "contain",
+              bare: true,
+              captionIcon: "assets/icons/nkannea.png",
+            },
+          ],
+        },
+        {
+          left: [
+            { t: "kicker", text: "Design & Culture" },
+            {
+              t: "p",
+              lead: true,
+              text: "As for design, I love my culture and implement it any way I can into many of my designs. The icons are derived from the Adinkra symbols of Ghana—all symbols have a name and meaning, and they tie into the program they're attached to.",
+            },
+            {
+              t: "p",
+              text: "For visual design, I gave it an opaque frosted look for a sense of futurism, then added patterns all around the system to give it a tech feel while mostly mimicking the style of Ghanaian Kente cloth. Beyond that, I used a frosted opaque theme in the background, sections, and cards to build upon the Windows 11 aesthetic for a more tasteful, transforming look compared to a static background. Lastly, the main color of the different clients is pulled from whatever accent color your OS is using, so it always matches and blends with your computer theme.",
+            },
+            { t: "tags", title: "Built with", items: ["Rust", "Windows 11", "Adinkra Icons", "Kente Patterns"] },
+          ],
+          right: [
+            {
+              t: "image",
+              img: img(
+                "denkyem",
+                "Denkyem - Rust-based System Monitor and Task Manager",
+                "Denkyem (Task Manager) — connects to adaptability and resourcefulness."
+              ),
+              fit: "contain",
+              bare: true,
+              captionIcon: "assets/icons/denkyem.png",
+            },
+          ],
+        },
+      ],
+    },
+    {
+      id: "os-portfolio",
+      title: "Old portfolio",
+      subtitle: "Portfolio v1",
+      icon: "monitor",
+      tagline: "Personal Project · Apr 2026",
+      blurb: "My previous portfolio: a retro operating-system desktop with draggable windows.",
+      spreads: [
+        {
+          left: [
+            { t: "kicker", text: "Personal Project · Apr 2026" },
+            { t: "title", text: "Old portfolio", sub: "Retro desktop portfolio", icon: "monitor" },
+            {
+              t: "p",
+              lead: true,
+              text: "As much as I liked (more like tolerated) my old portfolio, I felt like I could push the boundaries of my creativeness to create something even better. Hence, my current cozy shelf portfolio. That being said, I still want to highlight and archive it somewhere. The old Windows XP design with a modern sleek design combined what I strive for in designs. Taking the old and blending it with the new. I wanted it to feel like going through my personal computer with all my projects and unique quirks.",
+            },
+            {
+              t: "list",
+              title: "Features",
+              items: [
+                "Window manager with focus, minimise, maximise and resize",
+                "Taskbar and start menu",
+                "Music snippets player",
+                "Day / night theme toggle",
+              ],
+            },
+            { t: "tags", title: "Built with", items: ["Figma", "HTML", "CSS", "JavaScript", "Node"] },
+          ],
+          right: [
+            {
+              t: "gallery",
+              cols: 1,
+              bare: true,
+              large: true,
+              fit: "contain",
+              images: [
+                img("os-desktop", "Old portfolio desktop - Retro XP-inspired UI with sticky note and desktop icons"),
+                img("os-projects", "Old portfolio window manager - My Projects folder launcher"),
+                img("os-dark", "Old portfolio dark theme - Retro Start menu navigation"),
+              ],
+            },
+          ],
+        },
+      ],
+    },
+    {
+      id: "long-distance-app",
+      title: "Long Distance Web App",
+      subtitle: "J&J · Progressive Web App",
+      icon: "phone",
+      logo: "assets/icons/jj.png",
+      tagline: "Personal Project · PWA",
+      blurb: "A cute, cozy Progressive Web App built for my long-distance relationship—downloadable on Android and iPhone without an App Store fee.",
+      spreads: [
+        {
+          left: [
+            { t: "kicker", text: "Personal Project · PWA" },
+            { t: "title", text: "Long Distance Web App", sub: "J&J · Progressive Web App", logo: "assets/icons/jj.png" },
+            {
+              t: "p",
+              lead: true,
+              text: "My girlfriend and I are long-distance, and it isn't easy sometimes. To help ease the struggle, I created a PWA (Progressive Web App) to mimic an actual phone app, be downloadable from a browser, and stay compatible on both Android and iPhone. Making a real Android app isn't hard, but iPhone requires a $99 yearly developer fee. I love my girlfriend, but saving that money for the next trip is better, so a PWA was a great free alternative. This web app is packed with games, cute ways to send letters, sticky notes, and photos, a digital pet, a calendar, location sharing, and even a movie-sharing feature that uses web links so we can watch together at the same time.",
+            },
+            {
+              t: "p",
+              text: "As for the design, I wanted something cute and cozy. I pulled the design style from my pixel-art portfolio while also drawing from my music app, Tap In, to create the visual design on this web app.",
+            },
+            { t: "tags", title: "Built with", items: ["PWA", "React", "TypeScript", "Mobile-First UI"] },
+          ],
+          right: [
+            {
+              t: "gallery",
+              phone: true,
+              large: true,
+              cols: 2,
+              images: [
+                img("jj-1", "Long Distance Web App - Home screen with dual time zones, weather, distance map, and trip countdown"),
+                img("jj-2", "Long Distance Web App - Appearance settings with dark/light modes and custom color palettes"),
+              ],
+            },
+          ],
+        },
+      ],
+    },
+    {
+      id: "freelance",
+      title: "Freelance",
+      subtitle: "Sites, Apps & Editing",
+      icon: "camera",
+      tagline: "Designer, Developer & Editor · 2016 – present",
+      blurb: "Websites, church media and photo and video editing for clients.",
+      spreads: [
+        {
+          left: [
+            { t: "kicker", text: "Freelance · 2016 – present" },
+            { t: "title", text: "Freelance Work", sub: "Sites, apps & editing", icon: "camera" },
+            {
+              t: "p",
+              text: "Client work across sites, apps and editing: redesigning MarthaEDU's website for usability and accessibility, and recording, photographing and editing sermons and events for All Nations Church NW. I also edit videos, photos, thumbnails and cover art for creators and artists.",
+            },
+            { t: "h", text: "MarthaEDU" },
+            {
+              t: "image",
+              img: { src: "assets/projects/marthaedu.mp4", poster: "assets/projects/marthaedu-poster.webp", alt: "Scrolling through the Martha Educational Foundation website" },
+              fit: "contain",
+            },
+          ],
+          right: [
+            { t: "h", text: "All Nations Church NW" },
+            { t: "placeholder", label: "Coming soon", note: "Church media photos and edits.", ratio: "2 / 1" },
+          ],
+        },
+      ],
+    },
+    {
       id: "cjc-music",
       title: "CJC Music",
       subtitle: "Music Brand Website",
@@ -596,52 +854,6 @@ const dev: Book = {
       ],
     },
     {
-      id: "os-portfolio",
-      title: "Old portfolio",
-      subtitle: "Portfolio v1",
-      icon: "monitor",
-      tagline: "Personal Project · Apr 2026",
-      blurb: "My previous portfolio: a retro operating-system desktop with draggable windows.",
-      spreads: [
-        {
-          left: [
-            { t: "kicker", text: "Personal Project · Apr 2026" },
-            { t: "title", text: "Old portfolio", sub: "Retro desktop portfolio", icon: "monitor" },
-            {
-              t: "p",
-              lead: true,
-              text: "As much as I liked (more like tolerated) my old portfolio, I felt like I could push the boundaries of my creativeness to create something even better. Hence, my current cozy shelf portfolio. That being said, I still want to highlight and archive it somewhere. The old Windows XP design with a modern sleek design combined what I strive for in designs. Taking the old and blending it with the new. I wanted it to feel like going through my personal computer with all my projects and unique quirks.",
-            },
-            {
-              t: "list",
-              title: "Features",
-              items: [
-                "Window manager with focus, minimise, maximise and resize",
-                "Taskbar and start menu",
-                "Music snippets player",
-                "Day / night theme toggle",
-              ],
-            },
-            { t: "tags", title: "Built with", items: ["Figma", "HTML", "CSS", "JavaScript", "Node"] },
-          ],
-          right: [
-            {
-              t: "gallery",
-              cols: 1,
-              bare: true,
-              large: true,
-              fit: "contain",
-              images: [
-                img("os-desktop", "Old portfolio desktop - Retro XP-inspired UI with sticky note and desktop icons"),
-                img("os-projects", "Old portfolio window manager - My Projects folder launcher"),
-                img("os-dark", "Old portfolio dark theme - Retro Start menu navigation"),
-              ],
-            },
-          ],
-        },
-      ],
-    },
-    {
       id: "dnd-database",
       title: "D&D Database",
       subtitle: "Campaign Database",
@@ -671,76 +883,6 @@ const dev: Book = {
       ],
     },
     {
-      id: "ghana-language",
-      title: "Biribiara Bɔkɔɔ",
-      subtitle: "Ghanaian Language Learning",
-      icon: "globe",
-      logo: "assets/icons/ghana.svg",
-      tagline: "Personal Project · Oct 2026",
-      blurb: "Biribiara Bɔkɔɔ: a personal study app for learning Twi and Fante with voice recordings, notes, and memorization.",
-      spreads: [
-        {
-          left: [
-            { t: "kicker", text: "Personal Project · Oct 2026" },
-            { t: "title", text: "Biribiara Bɔkɔɔ", sub: "Ghanaian Language Learning", logo: "assets/icons/ghana.svg" },
-            {
-              t: "p",
-              lead: true,
-              text: "Culture is very important to me and I often try to keep it alive. One thing I started doing again to keep it alive is to speak and better my Twi and Fante, which are languages in Ghana. That's why I made a personal study app for myself called \"Biribiara Bɔkɔɔ\" (Bee-beeyah-boh-koh), meaning \"Everything Cool\" which is my little catchphrase.",
-            },
-            {
-              t: "p",
-              text: "I used the Ghanaian flag colors, golden accents relating to the abundance of Gold in Ghana (formerly called the Gold Coast), and Adinkra symbols, which are Akan symbols with deep-rooted meaning. These blended together into a Quizlet-like studying platform where I can input words, phrases, and sentences to study with my own voice recordings, notes, and a studying algorithm to better memorization.",
-            },
-          ],
-          right: [
-            {
-              t: "gallery",
-              cols: 1,
-              bare: true,
-              fit: "contain",
-              images: [
-                img("bb-1", "Biribiara Bɔkɔɔ - Flashcards study mode with audio pronunciation"),
-                img("bb-2", "Biribiara Bɔkɔɔ - Vocabulary library and phrase mastery list"),
-                img("bb-3", "Biribiara Bɔkɔɔ - Side-by-side bilingual parallel text reader"),
-              ],
-            },
-          ],
-        },
-        {
-          left: [
-            { t: "spacer" },
-            {
-              t: "gallery",
-              phone: true,
-              large: true,
-              cols: 2,
-              images: [
-                img("bb-4", "Biribiara Bɔkɔɔ - Mobile flashcards interface"),
-                img("bb-vocab", "Biribiara Bɔkɔɔ - Create New Vocabulary entry modal"),
-              ],
-            },
-            { t: "spacer" },
-          ],
-          right: [
-            { t: "kicker", text: "Features & Stack" },
-            {
-              t: "list",
-              title: "Core features",
-              items: [
-                "Flashcards with flip interactions, shuffle mode and native audio clips",
-                "Vocabulary categorization by word, phrase, and sentence",
-                "Mastery tracking: Unrated, Difficult, Good, and Mastered",
-                "Custom Akan character bar (ɛ, ɔ, ŋ, Ɲ) for authentic input",
-                "Dual-column parallel text reader for bilingual study",
-              ],
-            },
-            { t: "tags", title: "Built with", items: ["Figma", "React", "TypeScript", "Tailwind CSS", "Web Audio API"] },
-          ],
-        },
-      ],
-    },
-    {
       id: "toy-bin",
       title: "Toy Bin",
       subtitle: "Roblox Game",
@@ -763,36 +905,6 @@ const dev: Book = {
           right: [
             { t: "placeholder", label: "Coming soon", note: "In-game screenshots.", ratio: "4 / 3" },
             { t: "placeholder", label: "Coming soon", note: "Play link.", ratio: "16 / 6" },
-          ],
-        },
-      ],
-    },
-    {
-      id: "freelance",
-      title: "Freelance",
-      subtitle: "Sites, Apps & Editing",
-      icon: "camera",
-      tagline: "Designer, Developer & Editor · 2016 – present",
-      blurb: "Websites, church media and photo and video editing for clients.",
-      spreads: [
-        {
-          left: [
-            { t: "kicker", text: "Freelance · 2016 – present" },
-            { t: "title", text: "Freelance Work", sub: "Sites, apps & editing", icon: "camera" },
-            {
-              t: "p",
-              text: "Client work across sites, apps and editing: redesigning MarthaEDU's website for usability and accessibility, and recording, photographing and editing sermons and events for All Nations Church NW. I also edit videos, photos, thumbnails and cover art for creators and artists.",
-            },
-            { t: "h", text: "MarthaEDU" },
-            {
-              t: "image",
-              img: { src: "assets/projects/marthaedu.mp4", poster: "assets/projects/marthaedu-poster.webp", alt: "Scrolling through the Martha Educational Foundation website" },
-              fit: "contain",
-            },
-          ],
-          right: [
-            { t: "h", text: "All Nations Church NW" },
-            { t: "placeholder", label: "Coming soon", note: "Church media photos and edits.", ratio: "2 / 1" },
           ],
         },
       ],

@@ -192,7 +192,13 @@ export function Blocks({ blocks, ctx }: { blocks: Block[]; ctx: PageCtx }) {
           case "image":
             return (
               <div key={k} className={`b-image${b.bare ? " b-image--bare" : ""}${blocks.length === 1 ? " b-image--solo" : ""}`}>
-                <Picture img={b.img} fit={b.fit} maxH={b.maxH} />
+                <Picture img={b.captionIcon ? { ...b.img, caption: undefined } : b.img} fit={b.fit} maxH={b.maxH} />
+                {b.captionIcon && b.img.caption && (
+                  <div className="b-image__caprow">
+                    <img className="b-image__capicon" src={b.captionIcon} alt="" />
+                    <span>{b.img.caption}</span>
+                  </div>
+                )}
               </div>
             );
           case "gallery":
